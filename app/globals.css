@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#__next {
+  min-height: 100vh;
+}
+
+.container-fluid {
+  @apply p-4 md:p-8;
+}
+
+.page-header {
+  @apply text-3xl font-bold text-gray-900 mb-4;
+}
+
+.breadcrumb {
+  @apply flex items-center gap-2 text-sm text-gray-600 mb-4;
+}
+
+.panel {
+  @apply bg-white rounded-lg shadow p-4 md:p-6;
+}
+
+.panel-primary {
+  @apply border-l-4 border-blue-500;
+}
+
+.panel-green {
+  @apply border-l-4 border-green-500;
+}
+
+.panel-yellow {
+  @apply border-l-4 border-yellow-500;
+}
+
+.panel-info {
+  @apply border-l-4 border-cyan-500;
+}
+
+.progress {
+  @apply w-full h-4 bg-gray-200 rounded-full overflow-hidden;
+}
+
+.progress-bar {
+  @apply h-full bg-green-500 transition-all;
+}
+
+.alert {
+  @apply p-4 rounded-lg mb-4;
+}
+
+.alert-info {
+  @apply bg-blue-100 text-blue-700;
+}
+
+.btn {
+  @apply inline-block px-4 py-2 rounded font-medium transition-colors;
+}
+
+.btn-primary {
+  @apply bg-blue-600 text-white hover:bg-blue-700;
+}
+
+.btn-secondary {
+  @apply bg-gray-600 text-white hover:bg-gray-700;
+}
+
+.table {
+  @apply w-full border-collapse;
+}
+
+.table thead {
+  @apply bg-gray-200;
+}
+
+.table th {
+  @apply px-4 py-2 text-left font-semibold text-gray-700;
+}
+
+.table td {
+  @apply px-4 py-2 border-b border-gray-300;
+}
+
+.table tbody tr:hover {
+  @apply bg-gray-50;
+}
